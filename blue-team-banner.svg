@@ -61,52 +61,184 @@
     <circle cx="-50" cy="30" r="4" fill="#22c55e"/><circle cx="20" cy="62" r="4" fill="#22c55e"/><circle cx="-30" cy="-60" r="4" fill="#22c55e"/>
   </g>
 
+
+  <defs>
+    <!-- extra gradients for the detailed shield -->
+    <linearGradient id="rimOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/><stop offset="0.25" stop-color="#cbd5e1"/>
+      <stop offset="0.5" stop-color="#64748b"/><stop offset="0.72" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="rimInner" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f1f5f9"/><stop offset="0.5" stop-color="#94a3b8"/><stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/><stop offset="0.35" stop-color="#fbbf24"/>
+      <stop offset="0.65" stop-color="#b45309"/><stop offset="1" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="fieldA" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="fieldB" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="bandV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#475569"/><stop offset="0.18" stop-color="#cbd5e1"/>
+      <stop offset="0.5" stop-color="#ffffff"/><stop offset="0.82" stop-color="#94a3b8"/><stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="bandH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#475569"/><stop offset="0.2" stop-color="#e2e8f0"/>
+      <stop offset="0.5" stop-color="#ffffff"/><stop offset="0.8" stop-color="#94a3b8"/><stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+    <radialGradient id="boss2" cx="0.36" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.25" stop-color="#e2e8f0"/>
+      <stop offset="0.65" stop-color="#94a3b8"/><stop offset="1" stop-color="#334155"/>
+    </radialGradient>
+    <radialGradient id="gem" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e0f2fe"/><stop offset="0.35" stop-color="#38bdf8"/>
+      <stop offset="0.8" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0c1a4a"/>
+    </radialGradient>
+    <radialGradient id="gemRed" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fee2e2"/><stop offset="0.4" stop-color="#ef4444"/><stop offset="1" stop-color="#7f1d1d"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#e2e8f0"/>
+      <stop offset="0.5" stop-color="#94a3b8"/><stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="0.5" stop-color="#2563eb"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V6" stroke="#ffffff" stroke-width="0.6" opacity="0.07"/>
+    </pattern>
+    <clipPath id="fieldClip">
+      <path d="M100 20 C133 20 161 25 181 32 V93 C181 144 149 180 100 201 C51 180 19 144 19 93 V32 C39 25 67 20 100 20 Z"/>
+    </clipPath>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
   <!-- two crossed swords behind the shield -->
-  <g transform="translate(153 141) rotate(-40) scale(1.22) translate(-151 0)">
-    <path d="M78 -7 H262 L284 0 L262 7 H78 Z" fill="url(#steelV2)" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M80 0 H258" stroke="#64748b" stroke-width="1.6"/>
-    <path d="M80 -5 H256" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
-    <rect x="66" y="-20" width="12" height="40" rx="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.5"/>
-    <circle cx="72" cy="-21" r="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.2"/>
-    <circle cx="72" cy="21" r="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.2"/>
-    <rect x="26" y="-5.5" width="40" height="11" rx="3" fill="#1e3a8a" stroke="#0f172a" stroke-width="1.2"/>
-    <path d="M32 -5 L36 5 M40 -5 L44 5 M48 -5 L52 5 M56 -5 L60 5" stroke="#60a5fa" stroke-width="1.4"/>
-    <circle cx="18" cy="0" r="9" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.5"/>
-    <circle cx="18" cy="0" r="3.5" fill="#3b82f6"/>
+  <g transform="translate(153 141) rotate(-40) scale(1.22) translate(-151 0)" filter="url(#drop)">
+    <!-- blade with fuller and bevelled edges -->
+    <path d="M80 -7.5 H258 L288 0 L258 7.5 H80 Z" fill="url(#blade)" stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M84 -1.6 H236 L248 0 L236 1.6 H84 Z" fill="#64748b" opacity="0.85"/>
+    <path d="M84 -1.6 H236" stroke="#f8fafc" stroke-width="0.6" opacity="0.8"/>
+    <path d="M80 -6 H257 L283 -0.6" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.75"/>
+    <path d="M80 6 H257 L283 0.6" fill="none" stroke="#334155" stroke-width="0.9" opacity="0.7"/>
+    <!-- ricasso -->
+    <rect x="78" y="-8" width="10" height="16" rx="1.5" fill="url(#steelV2)" stroke="#1e293b" stroke-width="1"/>
+    <!-- crossguard with curled quillons -->
+    <path d="M70 -24 C64 -22 63 -16 66 -12 L66 12 C63 16 64 22 70 24 C74 22 75 18 74 14 L74 -14 C75 -18 74 -22 70 -24 Z" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.3"/>
+    <circle cx="70" cy="-26" r="4.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.1"/>
+    <circle cx="70" cy="26" r="4.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.1"/>
+    <circle cx="70" cy="0" r="3.2" fill="url(#gem)" stroke="#78350f" stroke-width="0.8"/>
+    <path d="M68 -18 V-6 M68 6 V18" stroke="#fef3c7" stroke-width="0.8" opacity="0.8"/>
+    <!-- leather grip with wire wrap -->
+    <rect x="28" y="-5.8" width="38" height="11.6" rx="3.5" fill="url(#leather)" stroke="#0f172a" stroke-width="1.2"/>
+    <path d="M31 -5.5 L36 5.5 M36 -5.5 L41 5.5 M41 -5.5 L46 5.5 M46 -5.5 L51 5.5 M51 -5.5 L56 5.5 M56 -5.5 L61 5.5" stroke="#93c5fd" stroke-width="1.1" opacity="0.9"/>
+    <path d="M30 -3.5 H64" stroke="#ffffff" stroke-width="0.7" opacity="0.25"/>
+    <rect x="26" y="-6.5" width="4" height="13" rx="1.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="0.8"/>
+    <rect x="63" y="-6.5" width="4" height="13" rx="1.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="0.8"/>
+    <!-- faceted pommel with gem -->
+    <path d="M18 -11 L24 -6 L26 0 L24 6 L18 11 L12 6 L10 0 L12 -6 Z" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.3"/>
+    <path d="M18 -11 L18 11 M10 0 L26 0" stroke="#78350f" stroke-width="0.5" opacity="0.5"/>
+    <circle cx="18" cy="0" r="4.3" fill="url(#gem)" stroke="#78350f" stroke-width="0.9"/>
+    <circle cx="16.6" cy="-1.5" r="1.3" fill="#ffffff" opacity="0.9"/>
   </g>
-  <g transform="translate(153 141) rotate(-140) scale(1.22) translate(-151 0)">
-    <path d="M78 -7 H262 L284 0 L262 7 H78 Z" fill="url(#steelV2)" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M80 0 H258" stroke="#64748b" stroke-width="1.6"/>
-    <path d="M80 -5 H256" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
-    <rect x="66" y="-20" width="12" height="40" rx="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.5"/>
-    <circle cx="72" cy="-21" r="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.2"/>
-    <circle cx="72" cy="21" r="4" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.2"/>
-    <rect x="26" y="-5.5" width="40" height="11" rx="3" fill="#1e3a8a" stroke="#0f172a" stroke-width="1.2"/>
-    <path d="M32 -5 L36 5 M40 -5 L44 5 M48 -5 L52 5 M56 -5 L60 5" stroke="#60a5fa" stroke-width="1.4"/>
-    <circle cx="18" cy="0" r="9" fill="url(#gold)" stroke="#7c5a10" stroke-width="1.5"/>
-    <circle cx="18" cy="0" r="3.5" fill="#3b82f6"/>
+  <g transform="translate(153 141) rotate(-140) scale(1.22) translate(-151 0)" filter="url(#drop)">
+    <!-- blade with fuller and bevelled edges -->
+    <path d="M80 -7.5 H258 L288 0 L258 7.5 H80 Z" fill="url(#blade)" stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M84 -1.6 H236 L248 0 L236 1.6 H84 Z" fill="#64748b" opacity="0.85"/>
+    <path d="M84 -1.6 H236" stroke="#f8fafc" stroke-width="0.6" opacity="0.8"/>
+    <path d="M80 -6 H257 L283 -0.6" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.75"/>
+    <path d="M80 6 H257 L283 0.6" fill="none" stroke="#334155" stroke-width="0.9" opacity="0.7"/>
+    <!-- ricasso -->
+    <rect x="78" y="-8" width="10" height="16" rx="1.5" fill="url(#steelV2)" stroke="#1e293b" stroke-width="1"/>
+    <!-- crossguard with curled quillons -->
+    <path d="M70 -24 C64 -22 63 -16 66 -12 L66 12 C63 16 64 22 70 24 C74 22 75 18 74 14 L74 -14 C75 -18 74 -22 70 -24 Z" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.3"/>
+    <circle cx="70" cy="-26" r="4.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.1"/>
+    <circle cx="70" cy="26" r="4.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.1"/>
+    <circle cx="70" cy="0" r="3.2" fill="url(#gem)" stroke="#78350f" stroke-width="0.8"/>
+    <path d="M68 -18 V-6 M68 6 V18" stroke="#fef3c7" stroke-width="0.8" opacity="0.8"/>
+    <!-- leather grip with wire wrap -->
+    <rect x="28" y="-5.8" width="38" height="11.6" rx="3.5" fill="url(#leather)" stroke="#0f172a" stroke-width="1.2"/>
+    <path d="M31 -5.5 L36 5.5 M36 -5.5 L41 5.5 M41 -5.5 L46 5.5 M46 -5.5 L51 5.5 M51 -5.5 L56 5.5 M56 -5.5 L61 5.5" stroke="#93c5fd" stroke-width="1.1" opacity="0.9"/>
+    <path d="M30 -3.5 H64" stroke="#ffffff" stroke-width="0.7" opacity="0.25"/>
+    <rect x="26" y="-6.5" width="4" height="13" rx="1.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="0.8"/>
+    <rect x="63" y="-6.5" width="4" height="13" rx="1.2" fill="url(#goldTrim)" stroke="#78350f" stroke-width="0.8"/>
+    <!-- faceted pommel with gem -->
+    <path d="M18 -11 L24 -6 L26 0 L24 6 L18 11 L12 6 L10 0 L12 -6 Z" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.3"/>
+    <path d="M18 -11 L18 11 M10 0 L26 0" stroke="#78350f" stroke-width="0.5" opacity="0.5"/>
+    <circle cx="18" cy="0" r="4.3" fill="url(#gem)" stroke="#78350f" stroke-width="0.9"/>
+    <circle cx="16.6" cy="-1.5" r="1.3" fill="#ffffff" opacity="0.9"/>
   </g>
 
-  <!-- armour shield (knight's heater shield) -->
-  <g transform="translate(73 52) scale(0.8)">
-    <!-- outer steel rim -->
-    <path d="M100 0 C140 0 175 6 200 16 V92 C200 156 160 198 100 222 C40 198 0 156 0 92 V16 C25 6 60 0 100 0 Z" fill="url(#steel)" stroke="#0f172a" stroke-width="3"/>
-    <!-- blue field -->
-    <path d="M100 14 C134 14 164 19 186 27 V93 C186 147 152 184 100 206 C48 184 14 147 14 93 V27 C36 19 66 14 100 14 Z" fill="url(#field)"/>
-    <!-- steel cross bands -->
-    <path d="M90 15 H110 V205 C106 207 103 208 100 209 C97 208 94 207 90 205 Z" fill="url(#steelV)" opacity="0.95"/>
-    <path d="M14 80 H186 V100 H14 Z" fill="url(#steel)" opacity="0.95"/>
-    <!-- central boss -->
-    <circle cx="100" cy="90" r="26" fill="url(#boss)" stroke="#0f172a" stroke-width="2"/>
-    <circle cx="93" cy="82" r="8" fill="#ffffff" opacity="0.55"/>
-    <!-- rivets on the rim -->
-    <g fill="url(#rivet)" stroke="#0f172a" stroke-width="1">
-      <circle cx="22" cy="24" r="5"/><circle cx="60" cy="12" r="5"/><circle cx="140" cy="12" r="5"/><circle cx="178" cy="24" r="5"/>
-      <circle cx="8" cy="60" r="5"/><circle cx="192" cy="60" r="5"/><circle cx="10" cy="120" r="5"/><circle cx="190" cy="120" r="5"/>
-      <circle cx="35" cy="172" r="5"/><circle cx="165" cy="172" r="5"/><circle cx="100" cy="214" r="5"/>
+  <!-- armour shield (detailed heater shield) -->
+  <g transform="translate(73 52) scale(0.8)" filter="url(#drop)">
+    <!-- outer bevelled steel rim -->
+    <path d="M100 0 C140 0 175 6 200 16 V92 C200 156 160 198 100 222 C40 198 0 156 0 92 V16 C25 6 60 0 100 0 Z" fill="url(#rimOuter)" stroke="#0b1222" stroke-width="3"/>
+    <path d="M100 6 C137 6 169 11 193 20 V92 C193 151 156 191 100 214 C44 191 7 151 7 92 V20 C31 11 63 6 100 6 Z" fill="url(#rimInner)" stroke="#1e293b" stroke-width="1"/>
+    <!-- gold trim line -->
+    <path d="M100 13 C135 13 163 18 186 26 V93 C186 147 152 185 100 207 C48 185 14 147 14 93 V26 C37 18 65 13 100 13 Z" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1"/>
+    <!-- quartered blue field -->
+    <g clip-path="url(#fieldClip)">
+      <rect x="0" y="0" width="100" height="90" fill="url(#fieldA)"/>
+      <rect x="100" y="0" width="100" height="90" fill="url(#fieldB)"/>
+      <rect x="0" y="90" width="100" height="140" fill="url(#fieldB)"/>
+      <rect x="100" y="90" width="100" height="140" fill="url(#fieldA)"/>
+      <rect x="0" y="0" width="200" height="230" fill="url(#hatch)"/>
+      <!-- faint circuit traces (cyber motif) -->
+      <g fill="none" stroke="#7dd3fc" stroke-width="1.2" opacity="0.35" stroke-linecap="round">
+        <path d="M30 40 H55 L65 50 H80"/><circle cx="30" cy="40" r="2.2" fill="#7dd3fc"/>
+        <path d="M40 62 H60 L70 72"/><circle cx="40" cy="62" r="2.2" fill="#7dd3fc"/>
+        <path d="M170 42 H145 L135 52 H120"/><circle cx="170" cy="42" r="2.2" fill="#7dd3fc"/>
+        <path d="M160 64 H140 L130 74"/><circle cx="160" cy="64" r="2.2" fill="#7dd3fc"/>
+        <path d="M40 120 H62 L72 110 H82"/><circle cx="40" cy="120" r="2.2" fill="#7dd3fc"/>
+        <path d="M58 150 L72 136 H84"/><circle cx="58" cy="150" r="2.2" fill="#7dd3fc"/>
+        <path d="M160 120 H138 L128 110 H118"/><circle cx="160" cy="120" r="2.2" fill="#7dd3fc"/>
+        <path d="M142 150 L128 136 H116"/><circle cx="142" cy="150" r="2.2" fill="#7dd3fc"/>
+      </g>
+      <!-- inner shadow along the trim -->
+      <path d="M100 20 C133 20 161 25 181 32 V93 C181 144 149 180 100 201 C51 180 19 144 19 93 V32 C39 25 67 20 100 20 Z" fill="none" stroke="#020617" stroke-width="8" opacity="0.35"/>
     </g>
-    <!-- light highlight on the steel -->
-    <path d="M100 4 C64 4 32 10 8 19 V60 C30 40 64 28 100 26 Z" fill="#ffffff" opacity="0.18"/>
+    <!-- steel cross bands with engraved edges -->
+    <path d="M89 20 H111 V203 C107 205 103 206 100 207 C97 206 93 205 89 203 Z" fill="url(#bandV)" stroke="#1e293b" stroke-width="1"/>
+    <path d="M92.5 22 V201 M107.5 22 V201" stroke="#475569" stroke-width="0.7" opacity="0.8"/>
+    <path d="M19 79 H181 V101 H19 Z" fill="url(#bandH)" stroke="#1e293b" stroke-width="1"/>
+    <path d="M21 82.5 H179 M21 97.5 H179" stroke="#475569" stroke-width="0.7" opacity="0.8"/>
+    <!-- small rivets on the bands -->
+    <g fill="url(#rivet)" stroke="#0f172a" stroke-width="0.7">
+      <circle cx="100" cy="32" r="2.6"/><circle cx="100" cy="52" r="2.6"/><circle cx="100" cy="128" r="2.6"/>
+      <circle cx="100" cy="150" r="2.6"/><circle cx="100" cy="172" r="2.6"/><circle cx="100" cy="192" r="2.6"/>
+      <circle cx="30" cy="90" r="2.6"/><circle cx="50" cy="90" r="2.6"/><circle cx="150" cy="90" r="2.6"/><circle cx="170" cy="90" r="2.6"/>
+    </g>
+    <!-- central boss: fluted ring + dome + gem -->
+    <circle cx="100" cy="90" r="31" fill="url(#goldTrim)" stroke="#78350f" stroke-width="1.5"/>
+    <g stroke="#78350f" stroke-width="1" opacity="0.6">
+      <path d="M100 59 V65 M100 115 V121 M69 90 H75 M125 90 H131 M78 68 L82 72 M118 108 L122 112 M122 68 L118 72 M82 108 L78 112"/>
+    </g>
+    <circle cx="100" cy="90" r="24" fill="url(#boss2)" stroke="#0f172a" stroke-width="1.6"/>
+    <circle cx="100" cy="90" r="18" fill="none" stroke="#475569" stroke-width="0.8" opacity="0.7"/>
+    <circle cx="100" cy="90" r="9" fill="url(#gem)" stroke="#0f172a" stroke-width="1.2" filter="url(#glow)"/>
+    <path d="M100 81 L104 90 L100 99 L96 90 Z" fill="#ffffff" opacity="0.25"/>
+    <circle cx="97" cy="86.5" r="2.4" fill="#ffffff" opacity="0.95"/>
+    <ellipse cx="91" cy="78" rx="8" ry="4.5" fill="#ffffff" opacity="0.45" transform="rotate(-30 91 78)"/>
+    <!-- rim rivets -->
+    <g fill="url(#rivet)" stroke="#0f172a" stroke-width="1">
+      <circle cx="22" cy="18" r="3.8"/><circle cx="60" cy="8" r="3.8"/><circle cx="100" cy="4.5" r="3.8"/><circle cx="140" cy="8" r="3.8"/><circle cx="178" cy="18" r="3.8"/>
+      <circle cx="4" cy="55" r="3.8"/><circle cx="196" cy="55" r="3.8"/><circle cx="4" cy="100" r="3.8"/><circle cx="196" cy="100" r="3.8"/>
+      <circle cx="16" cy="145" r="3.8"/><circle cx="184" cy="145" r="3.8"/><circle cx="48" cy="187" r="3.8"/><circle cx="152" cy="187" r="3.8"/><circle cx="100" cy="216" r="3.8"/>
+    </g>
+    <!-- sheen + edge highlight -->
+    <path d="M100 0 C140 0 175 6 200 16 V92 C200 156 160 198 100 222 C40 198 0 156 0 92 V16 C25 6 60 0 100 0 Z" fill="url(#sheen)"/>
+    <path d="M8 22 C32 12 64 6 100 6" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
   </g>
 
   <!-- text -->
