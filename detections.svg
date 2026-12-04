@@ -2,7 +2,7 @@
 <defs><linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122b"/><stop offset="1" stop-color="#0b2a5c"/></linearGradient></defs>
 <rect width="1200" height="530" rx="18" fill="url(#dbg)"/>
 <text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Detection library</text>
-<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">107 detection rules · 91 ATT&amp;CK techniques · 8 projects · auto-updated 2026-12-02</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">107 detection rules · 92 ATT&amp;CK techniques · 8 projects · auto-updated 2026-12-04</text>
 <rect x="40" y="112" width="255" height="102" rx="12" fill="#0b1a3a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
 <text x="60" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">71</text>
 <text x="60" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Sigma rules</text>
@@ -16,7 +16,7 @@
 <text x="60" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Splunk searches</text>
 <text x="60" y="321" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">SPL</text>
 <rect x="310" y="228" width="255" height="102" rx="12" fill="#0b1a3a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
-<text x="330" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">91</text>
+<text x="330" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">92</text>
 <text x="330" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">ATT&amp;CK techniques</text>
 <text x="330" y="321" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">detected</text>
 <text x="40" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#38bdf8">SIGMA SEVERITY</text>
@@ -64,8 +64,8 @@
 <text x="1120" y="267" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">10</text>
 <text x="620" y="287" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">Defense Impairment</text>
 <rect x="810" y="276" width="300" height="14" rx="4" fill="#0f1d3d"/>
-<rect x="810" y="276" width="100" height="14" rx="4" fill="#22d3ee" fill-opacity="0.63"/>
-<text x="1120" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">5</text>
+<rect x="810" y="276" width="120" height="14" rx="4" fill="#22d3ee" fill-opacity="0.67"/>
+<text x="1120" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">6</text>
 <text x="620" y="308" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">Credential Access</text>
 <rect x="810" y="297" width="300" height="14" rx="4" fill="#0f1d3d"/>
 <rect x="810" y="297" width="240" height="14" rx="4" fill="#22d3ee" fill-opacity="0.89"/>
