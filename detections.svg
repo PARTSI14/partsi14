@@ -2,7 +2,7 @@
 <defs><linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122b"/><stop offset="1" stop-color="#0b2a5c"/></linearGradient></defs>
 <rect width="1200" height="530" rx="18" fill="url(#dbg)"/>
 <text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Detection library</text>
-<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">141 detection rules · 111 ATT&amp;CK techniques · 10 projects · auto-updated 2026-12-11</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">141 detection rules · 111 ATT&amp;CK techniques · 11 projects · auto-updated 2026-12-12</text>
 <rect x="40" y="112" width="255" height="102" rx="12" fill="#0b1a3a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
 <text x="60" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">82</text>
 <text x="60" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Sigma rules</text>
@@ -12,7 +12,7 @@
 <text x="330" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">KQL queries</text>
 <text x="330" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Microsoft Sentinel</text>
 <rect x="40" y="228" width="255" height="102" rx="12" fill="#0b1a3a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
-<text x="60" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">37</text>
+<text x="60" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#22d3ee">44</text>
 <text x="60" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Splunk searches</text>
 <text x="60" y="321" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">SPL</text>
 <rect x="310" y="228" width="255" height="102" rx="12" fill="#0b1a3a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
