@@ -7,7 +7,7 @@ SOC analyst in transition, with **25+ years in payment systems**: POS, card serv
 My SOC skills come from hands-on labs (BTL1, Hack The Box CDSA path, CySA+) and from the projects on this page: detection rules for real attacks, unit-tested in CI and mapped to MITRE ATT&CK, ATT&CK for ICS, ATLAS and SPARTA.
 
 - 🎯 **Looking for:** SOC Analyst roles (L1 / L2), in Athens or remote
-- 🔭 **Currently:** HTB CDSA certified (Dec 2026) · building a [Splunk payment SOC](https://github.com/PARTSI14/splunk-payment-soc-pci-dss) mapped to PCI DSS v4.0 · growing my [detection-as-code](https://github.com/PARTSI14/detection-as-code) pipeline
+- 🔭 **Currently:** certified in HTB CDSA (Dec 2026), Blue Team Level 1 (BTL1), CompTIA Security+ (SY0-701), Certified Master SOC 2 Implementer, Security Awareness Practitioner and CS50 Cybersecurity (Harvard) · building a [Splunk payment SOC](https://github.com/PARTSI14/splunk-payment-soc-pci-dss) mapped to PCI DSS v4.0 · growing my [detection-as-code](https://github.com/PARTSI14/detection-as-code) pipeline
 - 🧭 **Production vs lab:** I keep them apart. Payment-systems work is production experience; SIEM, DFIR and threat hunting come from labs and the projects below.
 
 ## ⭐ Featured project
