@@ -14,7 +14,7 @@ My SOC skills come from hands-on labs (BTL1, Hack The Box CDSA path, CySA+) and 
 
 <a href="https://github.com/PARTSI14/detection-as-code"><img src="featured-detection-as-code.png" alt="Featured project detection-as-code: 37 Sigma rules from four attack case studies in one repository, checked by GitHub Actions on every change. 158 test cases, 6 bugs found (4 fixed, 2 accepted), about 30 seconds per run. Converted to Splunk SPL, Sentinel KQL and Elastic." width="100%"></a>
 ## 🎓 Certifications
-<img src="certifications.svg" alt="Certified: Blue Team Level 1 (BTL1), CompTIA Security+ (SY0-701), Certified Master SOC 2 Implementer, AWS Security Fundamentals, Microsoft Security, Compliance & Identity Fundamentals, CS50's Introduction to Cybersecurity (Harvard), Certified Security Awareness Practitioner, HTB Certified Defensive Security Analyst (CDSA). In progress: CompTIA CySA+" width="100%">
+<img src="certifications-2026-12.svg" alt="Certified: Blue Team Level 1 (BTL1), CompTIA Security+ (SY0-701), Certified Master SOC 2 Implementer, AWS Security Fundamentals, Microsoft Security, Compliance & Identity Fundamentals, CS50's Introduction to Cybersecurity (Harvard), Certified Security Awareness Practitioner, HTB Certified Defensive Security Analyst (CDSA). In progress: CompTIA CySA+" width="100%">
 
 <sub>✓ certified · ◷ in progress</sub>
 
