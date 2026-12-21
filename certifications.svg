@@ -20,8 +20,8 @@
 <rect x="820" y="49" width="327" height="38" rx="19" fill="#0b2a3a" stroke="#22d3ee" stroke-width="1.5"/>
 <path d="M833 68.0 L837 72.0 L845 63.0" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="853" y="73" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">Certified Security Awareness Practitioner</text>
-<rect x="1" y="97" width="375" height="38" rx="19" fill="#33280a" stroke="#f59e0b" stroke-width="1.5"/>
-<circle cx="20" cy="116.0" r="7" fill="none" stroke="#f59e0b" stroke-width="2"/><path d="M20 112.0 V116.0 L23 118.0" stroke="#f59e0b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<rect x="1" y="97" width="375" height="38" rx="19" fill="#0b2a3a" stroke="#22d3ee" stroke-width="1.5"/>
+<path d="M14 116.0 L18 120.0 L26 111.0" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="34" y="121" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">HTB Certified Defensive Security Analyst (CDSA)</text>
 <rect x="388" y="97" width="155" height="38" rx="19" fill="#33280a" stroke="#f59e0b" stroke-width="1.5"/>
 <circle cx="407" cy="116.0" r="7" fill="none" stroke="#f59e0b" stroke-width="2"/><path d="M407 112.0 V116.0 L410 118.0" stroke="#f59e0b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
