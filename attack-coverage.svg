@@ -2,8 +2,8 @@
 <defs><linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122b"/><stop offset="1" stop-color="#0b2a5c"/></linearGradient></defs>
 <rect width="1200" height="585" rx="18" fill="url(#cbg)"/>
 <text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">MITRE ATT&amp;CK coverage across my projects</text>
-<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">193 unique techniques and sub-techniques · 8 projects · ATT&amp;CK v20.1 · auto-updated 2026-11-22</text>
-<text x="40" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#38bdf8">ENTERPRISE · 155 TECHNIQUES</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">195 unique techniques and sub-techniques · 9 projects · ATT&amp;CK v20.1 · auto-updated 2026-12-22</text>
+<text x="40" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#38bdf8">ENTERPRISE · 157 TECHNIQUES</text>
 <text x="40" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Reconnaissance</text>
 <rect x="250" y="153" width="330" height="16" rx="4" fill="#0f1d3d"/>
 <rect x="250" y="153" width="43" height="16" rx="4" fill="#2563eb"/>
@@ -38,8 +38,8 @@
 <text x="590" y="341" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">9</text>
 <text x="40" y="365" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Credential Access</text>
 <rect x="250" y="353" width="330" height="16" rx="4" fill="#0f1d3d"/>
-<rect x="250" y="353" width="215" height="16" rx="4" fill="#3b82f6"/>
-<text x="590" y="366" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">15</text>
+<rect x="250" y="353" width="229" height="16" rx="4" fill="#60a5fa"/>
+<text x="590" y="366" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">16</text>
 <text x="40" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Discovery</text>
 <rect x="250" y="378" width="330" height="16" rx="4" fill="#0f1d3d"/>
 <rect x="250" y="378" width="272" height="16" rx="4" fill="#60a5fa"/>
@@ -62,8 +62,8 @@
 <text x="590" y="491" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">7</text>
 <text x="40" y="515" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Impact</text>
 <rect x="250" y="503" width="330" height="16" rx="4" fill="#0f1d3d"/>
-<rect x="250" y="503" width="186" height="16" rx="4" fill="#3b82f6"/>
-<text x="590" y="516" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">13</text>
+<rect x="250" y="503" width="200" height="16" rx="4" fill="#3b82f6"/>
+<text x="590" y="516" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">14</text>
 <text x="640" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#38bdf8">ICS · 38 TECHNIQUES</text>
 <text x="640" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Initial Access</text>
 <rect x="850" y="153" width="330" height="16" rx="4" fill="#0f1d3d"/>
