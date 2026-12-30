@@ -24,6 +24,7 @@ Click a card to open the project. This list updates itself every day from my pub
 
 <!-- PROJECTS:START -->
 <p>
+<a href="https://github.com/PARTSI14/sentinel-x-splunk"><img src="cards/sentinel-x-splunk.svg" width="49%" alt="sentinel-x-splunk: Splunk SPL detection engineering lab: 1,000 synthetic events, 15 attack scenarios, MITRE ATT&amp;CK mappings and validation of authentication detections with confusion matrices. Work in progress."></a>
 <a href="https://github.com/PARTSI14/splunk-payment-soc-pci-dss"><img src="cards/splunk-payment-soc-pci-dss.svg" width="49%" alt="splunk-payment-soc-pci-dss: Splunk SOC for a retail payment network: 12 SPL detections for card testing, terminal tampering and POS RAM scrapers, mapped to PCI DSS v4.0.1 and MITRE ATT&amp;CK"></a>
 <a href="https://github.com/PARTSI14/network-topology-discovery"><img src="cards/network-topology-discovery.svg" width="49%" alt="network-topology-discovery: Same Zeek logs, two SIEMs: how well do Splunk (SPL) and Elastic (ES|QL) rebuild a network topology from passive traffic? CIC-IDS2017."></a>
 <a href="https://github.com/PARTSI14/greek-gsis-taxisnet-cyberattack-2026"><img src="cards/greek-gsis-taxisnet-cyberattack-2026.svg" width="49%" alt="greek-gsis-taxisnet-cyberattack-2026: Incident analysis, KQL/Sigma detections and hunts for the Dec 2026 cyberattack on Greek GSIS infrastructure (Taxisnet, myAADE). Java4Shell exposure check and credential-stuffing detector."></a>
